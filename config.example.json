@@ -1,0 +1,9 @@
+{
+  "endpoint": "http://localhost:4100/api/health",
+  "method": "GET",
+  "headers": {
+    "Accept": "application/json"
+  },
+  "query": {},
+  "timeoutMs": 10000
+}
